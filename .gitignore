@@ -1,0 +1,10 @@
+# UiPath
+.local/
+.objects/
+*.bak
+TestCases/
+Output/
+
+# OS
+.DS_Store
+Thumbs.db

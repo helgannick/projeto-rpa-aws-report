@@ -1,0 +1,6 @@
+{
+  "Name": "AWS-Cost-Resources-Report",
+  "ProjectType": "Process",
+  "Description": "Automated daily report of AWS resources and costs using RPA",
+  "MainFile": "Main.xaml"
+}
